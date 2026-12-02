@@ -1,0 +1,820 @@
+Uri: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\ajax\libs\webfont\1.6.26\webfont.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67efd4b2cde609ffccf6a4e1_buy-badge-webflow-icon.svg
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67efd4b2cde609ffccf6a4e1_buy-badge-webflow-icon.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67efd4b2cde609ffccf6a4e2_buy-badge-text.svg
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67efd4b2cde609ffccf6a4e2_buy-badge-text.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67eff805e331fc597d641dbd_a157f4ca9e84d52ca4810c69ef83be19_Logo text.svg
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67eff805e331fc597d641dbd_a157f4ca9e84d52ca4810c69ef83be19_Logo text.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2ac4986b62a2ae0e18392_Young-Woman-Enjoying-a-Moment-of-Tranquility.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f2d81afe36ab2b514a59ad_3da643113b0cfd85230b3d82142c4722_Serenity in Symmetry_ A Meditative Pose.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a44b0293560c1adf6763_Serene-Indoor-Space-with-Greenery.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67f3a4839b7701c27d22814f_Serene-Woman-in-Athletic-Wear.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccdcf0f3c1dc96a9f7357_Yoga-Pose-in-Sunlit-Room.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fccddc37fecb58d6987fca_Yoga-Practice-in-Serene-Outdoor-Setting.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20819505d549d047c317_Tranquility-Zen-Space.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20819505d549d047c317_Tranquility-Zen-Space.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fd20949f9f638d1914d2cc_Serene-Luxury-Indoor-Gym.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\67fe4a8a4402d6da49ab9229_Elderly-Woman-Meditating.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806520606499a379011506d_b1b6b51b97859911ea13894e54dd785e_check-square-broken.svg
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806520606499a379011506d_b1b6b51b97859911ea13894e54dd785e_check-square-broken.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3ecd95af9e0090dee9_Tranquil-Modernity_-Lakeside-Haven-Amidst-Nature.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3f4906887d5eabd27f_Serene-Meditation-Retreat-with-Natural-Hues.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806cf3fca75427773c2abd0_Aerial-View-of-Coastal-Region.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d1c1f19e5458f5bcd998_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\6806d3decd95af9e0094015c_Three-Women-in-Red-Athletic-Tops.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68073c98b5e8e745e4363edc_favicon.png
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68073c98b5e8e745e4363edc_favicon.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68073c9c8b5461fc2741b0aa_webclip.png
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68073c9c8b5461fc2741b0aa_webclip.png
+Content Type: image/png
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/68074f52be14cc38513c22fb_Serene-Yoga-Session.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\68074f52be14cc38513c22fb_Serene-Yoga-Session.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/css/sereniya.webflow.shared.d5731b206.css
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\css\sereniya.webflow.shared.d5731b206.css
+Content Type: text/css
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/js/webflow.2776e6ab.a2b19894e1405044.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\js\webflow.2776e6ab.a2b19894e1405044.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/js/webflow.43fd6bb8.9b565d696d1ee9b6.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\js\webflow.43fd6bb8.9b565d696d1ee9b6.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/js/webflow.5244e0ff.0862882302946c3d.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\js\webflow.5244e0ff.0862882302946c3d.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/js/webflow.schunk.99ccc0ffeaaea766.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\js\webflow.schunk.99ccc0ffeaaea766.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a456/js/webflow.schunk.b7cad701f94860c2.js
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a456\js\webflow.schunk.b7cad701f94860c2.js
+Content Type: text/javascript
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f79a5be482aa15992c9b20_Serenity-on-the-Water.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f79a5be482aa15992c9b20_Serenity-on-the-Water.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ab8cf43e4ff862ad63b9_Serene-Indoor-Botanical-Garden.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eac533b89f8d0529988f_Serene-Luxury-Indoor-Gym.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7eb50f76b6b3b8be02f6d_Serene-Spa-Room.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67f7ec1213304dad894a1d3f_Tranquil-Yoga-Session-in-Serene-Illuminated-Studio.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcd903f091189173ad30a6_Yoga-Practice-in-Serene-Outdoor-Setting.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcda2d68f54ff1d592f0fc_Determined-Man-Doing-Push-Ups.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-2600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-2600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-3200.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-3200.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdac0e1f6d5b0ee21446e_Yoga-Backbend-Close-Up.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\67fcdc23d804e1104fbb29a5_Yoga-Pose-in-Sunlit-Room.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed54eb4317fcfb999f21_Group-Yoga-Session.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed54eb4317fcfb999f21_Group-Yoga-Session.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-1080.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-1080.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-1600.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-1600.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-2000.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-2000.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-500.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-500.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-800.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion-p-800.webp
+Content Type: image/webp
+
+Uri: https://cdn.prod.website-files.com/67efd4b2cde609ffccf6a46d/6805ed6068923f3be5f59ecd_Dancer-in-Motion.webp
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\67efd4b2cde609ffccf6a46d\6805ed6068923f3be5f59ecd_Dancer-in-Motion.webp
+Content Type: image/webp
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=67efd4b2cde609ffccf6a456
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://sereniya.webflow.io/
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\index.htm
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/401
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\401.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/404
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\404.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/about
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\about.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/changelog
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\changelog.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/breath-stillness-journey
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\breath-stillness-journey.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/celestial-stretch-ceremony
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\celestial-stretch-ceremony.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/embodied-strength-ritual
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\embodied-strength-ritual.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/inner-core-awakening
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\inner-core-awakening.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/lunar-flow-release
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\lunar-flow-release.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/classes/ocean-flow-ritual
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\classes\ocean-flow-ritual.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/contact
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\contact.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/licensing
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\licensing.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/pricing
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\pricing.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/schedule
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\schedule.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/spaces/still-waters-room
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\spaces\still-waters-room.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/spaces/strength-sanctuary
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\spaces\strength-sanctuary.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/spaces/the-inner-light-hall
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\spaces\the-inner-light-hall.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/spaces/the-reflection-pool
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\spaces\the-reflection-pool.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/spaces/the-stillness-garden
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\spaces\the-stillness-garden.html
+Content Type: text/html
+
+Uri: https://sereniya.webflow.io/styleguide
+File Name: C:\Downloaded Web Sites\sereniya.webflow.io\styleguide.html
+Content Type: text/html
+
